@@ -5,7 +5,7 @@ def test_example():
         browser = p.chromium.launch(headless=False, slow_mo=400)
         page = browser.new_page()
 
-        # LOGIN
+        # LOGIN 
         page.goto("https://app.futurx.app")
         page.wait_for_url("**/u/login**", timeout=60000)
 
